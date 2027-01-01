@@ -25,3 +25,5 @@ git clone https://github.com && cd qwerty-v1.0/qwerty1.0 && sh qwerty.sh
 | **Wii** | SD Card (LetterBomb / ModMii) | Uses a standard SD card and DNS/MAC exploit. |
 | **3DS** | SD Card (Custom Firmware) | Requires an SD/microSD card and PC file transfer. |
 | **Nintendo Switch** | RCM Jig / SD Card | Depends on serial number (unpatched V1 units). |
+| **Zune HD** | OpenZDK / Liberate | Unlocks Windows CE Explorer and runs custom apps/games deployed via PC. |
+|**PS Vita**| HENKaku / enso | Uses the USB feature in VitaShell to transfer vpk files to the Vita. |
