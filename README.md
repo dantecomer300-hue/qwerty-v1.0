@@ -27,3 +27,5 @@ git clone https://github.com && cd qwerty-v1.0/qwerty1.0 && sh qwerty.sh
 | **Nintendo Switch** | RCM Jig / SD Card | Depends on serial number (unpatched V1 units). |
 | **Zune HD** | OpenZDK / Liberate | Unlocks Windows CE Explorer and runs custom apps/games deployed via PC. |
 |**PS Vita**| HENKaku / enso | Uses the USB feature in VitaShell to transfer vpk files to the Vita. |
+| **Wii U** | Aroma / Tiramisu | Uses an SD card and web browser exploit to install persistent custom firmware. |
+
